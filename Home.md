@@ -19,4 +19,4 @@
 
 ` }`
 ### 4. 测试机效果图
-![CarORCDemo](http://m.qpic.cn/psb?/V13dxhH52XJVF2/0kIPwJuvdkw6pYGQAk1Gz1*MzhtF0.*jP04oyf6EQQI!/b/dLwAAAAAAAAA&bo=SwG7AgAAAAARB8M!&rf=viewer_4)
+![CarORCDemo](http://m.qpic.cn/psb?/V12aJyZ41rMrFh/.0giOHWXgi*40.0Ouc9OUYXHiTgfXbNOWkOX4knkKeM!/b/dL4AAAAAAAAA&bo=sAGQAwAAAAARBxI!&rf=viewer_4)
